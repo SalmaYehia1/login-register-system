@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register Page</title>
+  <script src="validataion.js"></script>
+</head>
+
+<body>
+  <h2>Register Form</h2>
+  <form id="registerForm" action="register.php" method="POST" onsubmit="return validate_register()">
+    <label>Name:</label>
+    <input type="text" id="name" name="name"><br><br>
+    
+    <label>Email:</label>
+    <input type="text" id="email" name="email"><br><br>
+
+    <label>Password:</label>
+    <input type="password" id="password" name="password"><br><br>
+
+    <label>Confirm Password:</label>
+    <input type="password" id="confirm_password" name="confirm_password"><br><br>
+
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>
